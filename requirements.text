@@ -1,0 +1,9 @@
+langchain
+langchain_mcp_adapters
+langchain_openai
+langchain_community
+langgraph
+numpy
+pandas
+gradio
+sqlalchemy
